@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+api/.env
+*.db
+*.db-journal
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+web/.env.local
+next-env.d.ts
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+.vscode/

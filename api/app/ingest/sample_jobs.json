@@ -1,0 +1,432 @@
+[
+ {
+  "title": "Senior Full Stack Engineer (React / Node.js)",
+  "company": "Northwind Labs",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Northwind Labs builds workflow software for logistics teams.</p><p>You will own features end to end across our Next.js frontend and Node.js services.</p><ul><li>4+ years of experience building web apps</li><li>Strong React, Next.js and TypeScript</li><li>Node.js, Express and PostgreSQL</li><li>Docker and AWS</li><li>CI/CD with GitHub Actions</li></ul>",
+  "tags": [
+   "react",
+   "node",
+   "typescript"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 1,
+  "salary_min": 70000,
+  "salary_max": 110000,
+  "salary_text": "$70,000 - $110,000"
+ },
+ {
+  "title": "Full Stack Developer - AI Automation",
+  "company": "Brightloop",
+  "location": "Remote - Asia",
+  "remote": true,
+  "description": "<p>Brightloop helps small businesses automate customer conversations with AI.</p><ul><li>2+ years with Python and FastAPI or Node.js</li><li>Experience integrating LLMs (OpenAI, Groq, Claude) via APIs</li><li>Prompt engineering and RAG pipelines</li><li>Next.js dashboards</li><li>WhatsApp or chatbot integrations are a big plus</li></ul>",
+  "tags": [
+   "python",
+   "llm",
+   "nextjs"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 0,
+  "salary_min": 30000,
+  "salary_max": 55000,
+  "salary_text": "$30,000 - $55,000"
+ },
+ {
+  "title": "AI Integration Engineer",
+  "company": "Cobalt Signal",
+  "location": "Anywhere",
+  "remote": true,
+  "description": "<p>Join a small team shipping LLM features into a B2B SaaS product.</p><ul><li>Build RAG systems with LangChain and a vector database (pgvector or Pinecone)</li><li>Python, FastAPI, PostgreSQL</li><li>Evaluate prompts and agent workflows</li><li>3+ years of software engineering experience</li></ul>",
+  "tags": [
+   "ai",
+   "python",
+   "rag"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 2,
+  "salary_min": 60000,
+  "salary_max": 95000,
+  "salary_text": "$60,000 - $95,000"
+ },
+ {
+  "title": "Junior Frontend Developer",
+  "company": "Pixel Harbor",
+  "location": "Remote (Europe)",
+  "remote": true,
+  "description": "<p>Pixel Harbor is an agency building marketing sites for startups.</p><ul><li>1+ years experience with React or Vue</li><li>HTML, CSS, Tailwind CSS</li><li>Figma handoff</li><li>Git</li></ul>",
+  "tags": [
+   "frontend",
+   "react"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 3
+ },
+ {
+  "title": "Backend Engineer (Python)",
+  "company": "Ledgerly",
+  "location": "USA only",
+  "remote": true,
+  "description": "<p>Ledgerly builds accounting automation for US small businesses. Candidates must be authorized to work in the US.</p><ul><li>5+ years of experience with Python, Django or FastAPI</li><li>PostgreSQL, Redis, Celery</li><li>AWS, Docker, Kubernetes</li><li>Microservices and REST APIs</li></ul>",
+  "tags": [
+   "python",
+   "backend"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 1,
+  "salary_min": 140000,
+  "salary_max": 180000,
+  "salary_text": "$140,000 - $180,000"
+ },
+ {
+  "title": "Laravel Developer",
+  "company": "Cedar Stack",
+  "location": "Lahore, Pakistan",
+  "remote": false,
+  "description": "<p>On-site role at our Lahore office.</p><ul><li>2+ years of PHP and Laravel</li><li>MySQL, REST APIs</li><li>Vue.js or React on the frontend</li><li>Git and basic Linux server skills</li></ul>",
+  "tags": [
+   "php",
+   "laravel"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 2
+ },
+ {
+  "title": "Next.js Developer (Contract)",
+  "company": "Studio Fennel",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>3-month contract to rebuild a SaaS marketing site and dashboard.</p><ul><li>Next.js App Router, React, TypeScript</li><li>Tailwind CSS</li><li>Vercel deployment</li><li>Framer Motion or Three.js is a plus</li></ul>",
+  "tags": [
+   "nextjs",
+   "contract"
+  ],
+  "job_type": "contract",
+  "category": "Software Development",
+  "days_ago": 4
+ },
+ {
+  "title": "Machine Learning Engineer",
+  "company": "Quanta Fields",
+  "location": "Remote - EMEA",
+  "remote": true,
+  "description": "<p>Train and deploy ML models for demand forecasting.</p><ul><li>3+ years of experience in machine learning</li><li>Python, PyTorch, scikit-learn</li><li>MLOps: Docker, Kubernetes, Airflow</li><li>SQL and BigQuery</li></ul>",
+  "tags": [
+   "ml",
+   "python"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 5,
+  "salary_min": 80000,
+  "salary_max": 120000,
+  "salary_text": "$80,000 - $120,000"
+ },
+ {
+  "title": "Digital Marketing Specialist",
+  "company": "Greenleaf Commerce",
+  "location": "Remote - Worldwide",
+  "remote": true,
+  "description": "<p>Grow our ecommerce brand across search and social.</p><ul><li>2+ years of experience in digital marketing</li><li>SEO and content marketing</li><li>Meta Ads and Google Ads campaigns</li><li>Google Analytics (GA4) reporting</li><li>Email marketing with Klaviyo</li></ul>",
+  "tags": [
+   "marketing",
+   "seo"
+  ],
+  "job_type": "full_time",
+  "category": "Marketing",
+  "days_ago": 1,
+  "salary_min": 24000,
+  "salary_max": 40000,
+  "salary_text": "$24,000 - $40,000"
+ },
+ {
+  "title": "GTM Engineer",
+  "company": "Rocketline",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Rocketline is hiring a Go-To-Market engineer to build our outbound engine.</p><ul><li>Build lead generation workflows with Clay, n8n and Zapier</li><li>Cold email infrastructure and copywriting</li><li>CRM ops in HubSpot</li><li>Light scripting in Python or JavaScript</li><li>Understanding of ICP and positioning</li></ul>",
+  "tags": [
+   "gtm",
+   "growth"
+  ],
+  "job_type": "full_time",
+  "category": "Sales / Business",
+  "days_ago": 0,
+  "salary_min": 50000,
+  "salary_max": 80000,
+  "salary_text": "$50,000 - $80,000"
+ },
+ {
+  "title": "SEO Content Writer",
+  "company": "Wordsmith Co",
+  "location": "Anywhere",
+  "remote": true,
+  "description": "<p>Write long-form, search-optimised articles for SaaS clients.</p><ul><li>SEO and keyword research</li><li>Content writing and copywriting</li><li>WordPress</li><li>1+ years experience</li></ul>",
+  "tags": [
+   "writing",
+   "seo"
+  ],
+  "job_type": "part_time",
+  "category": "Writing",
+  "days_ago": 6
+ },
+ {
+  "title": "Social Media Manager",
+  "company": "Lumen Bakery Group",
+  "location": "Dubai, UAE",
+  "remote": false,
+  "description": "<p>On-site in Dubai. Manage our brand channels.</p><ul><li>Social media marketing on Instagram and TikTok</li><li>Content creation and video editing (CapCut, Premiere Pro)</li><li>Canva</li><li>3+ years experience</li></ul>",
+  "tags": [
+   "social media"
+  ],
+  "job_type": "full_time",
+  "category": "Marketing",
+  "days_ago": 3
+ },
+ {
+  "title": "Product Designer (UI/UX)",
+  "company": "Orbit Health Tech",
+  "location": "Remote - Americas",
+  "remote": true,
+  "description": "<p>Design patient-facing mobile and web experiences.</p><ul><li>4+ years in UI/UX design</li><li>Figma, prototyping, design systems</li><li>User research</li></ul>",
+  "tags": [
+   "design",
+   "figma"
+  ],
+  "job_type": "full_time",
+  "category": "Design",
+  "days_ago": 2,
+  "salary_min": 90000,
+  "salary_max": 130000,
+  "salary_text": "$90,000 - $130,000"
+ },
+ {
+  "title": "DevOps Engineer",
+  "company": "Ironclad Cloud",
+  "location": "Remote - Europe",
+  "remote": true,
+  "description": "<p>Own our cloud infrastructure.</p><ul><li>Terraform, Kubernetes, AWS</li><li>CI/CD pipelines, GitHub Actions</li><li>Monitoring with Prometheus and Grafana</li><li>Linux, Bash</li><li>5+ years of experience</li></ul>",
+  "tags": [
+   "devops"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 7,
+  "salary_min": 85000,
+  "salary_max": 115000,
+  "salary_text": "$85,000 - $115,000"
+ },
+ {
+  "title": "Data Analyst",
+  "company": "Tidewater Retail",
+  "location": "Remote - Asia Pacific",
+  "remote": true,
+  "description": "<p>Turn sales data into decisions.</p><ul><li>SQL, Excel and Power BI</li><li>Python with Pandas is a plus</li><li>Statistics</li><li>2+ years experience</li></ul>",
+  "tags": [
+   "data"
+  ],
+  "job_type": "full_time",
+  "category": "Data",
+  "days_ago": 1,
+  "salary_min": 20000,
+  "salary_max": 35000,
+  "salary_text": "$20,000 - $35,000"
+ },
+ {
+  "title": "React Native Developer",
+  "company": "Kitebox",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Build our cross-platform mobile app.</p><ul><li>React Native and TypeScript</li><li>Firebase</li><li>REST APIs and GraphQL</li><li>iOS and Android publishing</li></ul>",
+  "tags": [
+   "mobile"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 8
+ },
+ {
+  "title": "Flutter Developer",
+  "company": "Nimbus Apps",
+  "location": "Karachi, Pakistan",
+  "remote": false,
+  "description": "<p>Hybrid role in Karachi.</p><ul><li>Flutter and Dart</li><li>Firebase</li><li>REST APIs</li><li>1+ years experience</li></ul>",
+  "tags": [
+   "mobile",
+   "flutter"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 4
+ },
+ {
+  "title": "Prompt Engineer",
+  "company": "Verbatim AI",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Design and evaluate prompts for our LLM products.</p><ul><li>Prompt engineering for GPT, Claude and Llama models</li><li>Build evaluation datasets</li><li>Python scripting</li><li>Experience with AI agents and RAG</li></ul>",
+  "tags": [
+   "ai",
+   "prompt"
+  ],
+  "job_type": "contract",
+  "category": "Software Development",
+  "days_ago": 2,
+  "salary_min": 40000,
+  "salary_max": 70000,
+  "salary_text": "$40,000 - $70,000"
+ },
+ {
+  "title": "Customer Success Manager",
+  "company": "Helix CRM",
+  "location": "Remote - UK",
+  "remote": true,
+  "description": "<p>Look after our mid-market customers.</p><ul><li>Customer success or account management</li><li>HubSpot or Salesforce</li><li>Excellent written English</li><li>3+ years experience</li></ul>",
+  "tags": [
+   "customer success"
+  ],
+  "job_type": "full_time",
+  "category": "Customer Service",
+  "days_ago": 5
+ },
+ {
+  "title": "Python Developer (Junior)",
+  "company": "Snakebite Software",
+  "location": "Remote",
+  "remote": true,
+  "description": "<p>Great first remote role.</p><ul><li>Python, Flask or FastAPI</li><li>SQL</li><li>Git</li><li>Unit testing with Pytest</li><li>0-2 years experience</li></ul>",
+  "tags": [
+   "python",
+   "junior"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 1,
+  "salary_min": 18000,
+  "salary_max": 30000,
+  "salary_text": "$18,000 - $30,000"
+ },
+ {
+  "title": "Staff Software Engineer",
+  "company": "Meridian Payments",
+  "location": "New York, USA",
+  "remote": false,
+  "description": "<p>Lead architecture for our payments platform.</p><ul><li>10+ years of experience</li><li>Java, Kotlin, Go</li><li>Distributed systems, Kafka</li><li>AWS</li></ul>",
+  "tags": [
+   "backend",
+   "java"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 3,
+  "salary_min": 220000,
+  "salary_max": 280000,
+  "salary_text": "$220,000 - $280,000"
+ },
+ {
+  "title": "WordPress Developer",
+  "company": "Bloom Agency",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Build custom WordPress themes and WooCommerce stores.</p><ul><li>WordPress, PHP, WooCommerce</li><li>HTML, CSS, JavaScript</li><li>SEO basics</li><li>Elementor</li></ul>",
+  "tags": [
+   "wordpress",
+   "php"
+  ],
+  "job_type": "freelance",
+  "category": "Software Development",
+  "days_ago": 9
+ },
+ {
+  "title": "Video Editor (YouTube)",
+  "company": "Creatorhaus",
+  "location": "Anywhere",
+  "remote": true,
+  "description": "<p>Edit long-form YouTube videos for tech creators.</p><ul><li>Video editing with Premiere Pro or DaVinci Resolve</li><li>Motion graphics in After Effects</li><li>Thumbnail design in Photoshop</li></ul>",
+  "tags": [
+   "video"
+  ],
+  "job_type": "part_time",
+  "category": "Design",
+  "days_ago": 2
+ },
+ {
+  "title": "Head of Growth",
+  "company": "Sprout Finance",
+  "location": "Remote - USA",
+  "remote": true,
+  "description": "<p>Own acquisition for a fintech app.</p><ul><li>8+ years in growth marketing</li><li>Performance marketing, paid social, SEM</li><li>A/B testing and CRO</li><li>SQL and Looker</li></ul>",
+  "tags": [
+   "growth"
+  ],
+  "job_type": "full_time",
+  "category": "Marketing",
+  "days_ago": 4,
+  "salary_min": 170000,
+  "salary_max": 210000,
+  "salary_text": "$170,000 - $210,000"
+ },
+ {
+  "title": "Software Engineer, LLM Agents",
+  "company": "Atlas Robotics",
+  "location": "Remote - Worldwide",
+  "remote": true,
+  "description": "<p>Build agents that operate internal tools.</p><ul><li>Python and TypeScript</li><li>LLMs, AI agents, LangGraph</li><li>Vector databases</li><li>Docker</li><li>3+ years of experience</li></ul>",
+  "tags": [
+   "ai",
+   "agents"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 0,
+  "salary_min": 90000,
+  "salary_max": 140000,
+  "salary_text": "$90,000 - $140,000"
+ },
+ {
+  "title": "QA Automation Engineer",
+  "company": "Testwell",
+  "location": "Remote - Europe",
+  "remote": true,
+  "description": "<p>Automate end-to-end tests.</p><ul><li>Playwright or Cypress</li><li>JavaScript or TypeScript</li><li>CI/CD</li><li>2+ years experience in test automation</li></ul>",
+  "tags": [
+   "qa"
+  ],
+  "job_type": "full_time",
+  "category": "Software Development",
+  "days_ago": 6
+ },
+ {
+  "title": "Business Development Executive",
+  "company": "Codecraft Solutions",
+  "location": "Islamabad, Pakistan",
+  "remote": false,
+  "description": "<p>On-site in Islamabad. Bring new software clients.</p><ul><li>Lead generation on LinkedIn and Upwork</li><li>Cold email outreach</li><li>CRM</li><li>Sales experience with IT services</li></ul>",
+  "tags": [
+   "sales"
+  ],
+  "job_type": "full_time",
+  "category": "Sales / Business",
+  "days_ago": 2
+ },
+ {
+  "title": "Shopify Developer",
+  "company": "Mosaic Goods",
+  "location": "Worldwide",
+  "remote": true,
+  "description": "<p>Customise Shopify themes.</p><ul><li>Shopify Liquid, JavaScript</li><li>HTML, CSS</li><li>Conversion rate optimization</li></ul>",
+  "tags": [
+   "shopify"
+  ],
+  "job_type": "contract",
+  "category": "Software Development",
+  "days_ago": 10
+ }
+]
